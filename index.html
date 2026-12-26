@@ -37,8 +37,7 @@ const songs=[
  {title:"ເພງຕົວຢ່າງ B",artist:"ສິນລະປິນຕົວຢ່າງ",key:7,seq:[7,2,4,2],lines:["[G] ຄອດເພງຕົວຢ່າງ","[C] ຮຽນປ່ຽນຄອດຢ່າງຊ້າໆ","[D] ແລ້ວຄ່ອຍໆເພີ່ມຄວາມໄວ"]},
  {title:"ເພງຕົວຢ່າງ C",artist:"ສິນລະປິນຕົວຢ່າງ",key:9,seq:[9,4,0,7],lines:["[Am] ຝຶກຄອດໄມເນີ","[F] ຝຶກການປ່ຽນຄອດ","[C] ໃຫ້ສຽງກີຕ້າຊັດເຈນ"]},
  {title:"ເພງຕົວຢ່າງ D",artist:"ສິນລະປິນຕົວຢ່າງ",key:2,seq:[2,7,9,7],lines:["[D] ຕົວຢ່າງທີ່ສີ່","[G] ລອງປັບຄີຂຶ້ນລົງ","[A] ຕາມລະດັບສຽງທີ່ຮ້ອງສະດວກ"]}
-];
- ,
+  ,
 {
   "id": "daen-haeng-itsala",
   "title": "ແດນແຫ່ງອິດສະຫຼະ",
@@ -63,8 +62,8 @@ const songs=[
   ]
 }
 
-ຖ້າເປີດ `index.html` ແລ້ວບໍ່ແນ່ໃຈວ່າຕ້ອງວາງບ່ອນໃດ ໃຫ້ copy ສ່ວນຕົວຢ່າງເພງ 1 ເພງ (ປະມານ 10–20 ແຖວ) ຈາກ `index.html` ມາວາງໃນນີ້ ຂ້ອຍຈະປະກອບໃຫ້ພ້ອມວາງໄດ້ເລີຍ.
-const names=["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"];
+];
+
 let active=0,shift=0;
 function chordName(n){return names[(n+shift+120)%12]}
 function drawSongs(filter=""){let list=songs.filter(s=>(s.title+s.artist).toLowerCase().includes(filter.toLowerCase()));document.getElementById("songGrid").innerHTML=list.length?list.map(s=>`<div class="song"><div><b>${s.title}</b><small>${s.artist}</small></div><button class="primary" onclick="openSong(${songs.indexOf(s)})">ເບິ່ງຄອດ</button></div>`).join(""):'<div class="empty">ບໍ່ພົບເພງທີ່ຄົ້ນຫາ</div>'}
